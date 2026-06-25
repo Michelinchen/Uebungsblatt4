@@ -1,18 +1,18 @@
-﻿<?xml version="1.0"?>
+<?xml version="1.0"?>
 <DTS:Executable xmlns:DTS="www.microsoft.com/SqlServer/Dts"
   DTS:refId="Package"
   DTS:CreationDate="6/15/2026 2:29:01 PM"
   DTS:CreationName="Microsoft.Package"
   DTS:CreatorComputerName="MKBOOK"
   DTS:CreatorName="MKBOOK\micha"
-  DTS:DTSID="{12876EB9-609A-413B-AA1A-B645B8A4F9E5}"
+  DTS:DTSID="{04E291C0-94EE-4890-816D-83042FEB292D}"
   DTS:ExecutableType="Microsoft.Package"
   DTS:LastModifiedProductVersion="17.0.1016.0"
   DTS:LocaleID="1033"
   DTS:ObjectName="Package"
   DTS:PackageType="5"
   DTS:VersionBuild="13"
-  DTS:VersionGUID="{AF76EC04-B6E6-4C4E-A9AF-BE2F407FA224}">
+  DTS:VersionGUID="{09990B7D-F5BF-4D09-AB49-EC452A092C03}">
   <DTS:Property
     DTS:Name="PackageFormatVersion">8</DTS:Property>
   <DTS:Variables />
@@ -21,7 +21,7 @@
       DTS:refId="Package\Data Flow Task"
       DTS:CreationName="Microsoft.Pipeline"
       DTS:Description="Data Flow Task"
-      DTS:DTSID="{A2333E95-E93C-452B-AA2A-6A821E8CF351}"
+      DTS:DTSID="{DDEEEB5E-3121-4770-9544-27096A47C9D1}"
       DTS:ExecutableType="Microsoft.Pipeline"
       DTS:LocaleID="-1"
       DTS:ObjectName="Data Flow Task"
@@ -1656,7 +1656,7 @@ where [refTable].[SalesPersonId] = ?</property>
       DTS:refId="Package\Data Flow Task 1"
       DTS:CreationName="Microsoft.Pipeline"
       DTS:Description="Data Flow Task"
-      DTS:DTSID="{9F358998-A605-4C79-AB49-06E2DA31434E}"
+      DTS:DTSID="{60BE6A53-5F38-4187-945F-B7B08F799FA5}"
       DTS:ExecutableType="Microsoft.Pipeline"
       DTS:LocaleID="-1"
       DTS:ObjectName="Data Flow Task 1"

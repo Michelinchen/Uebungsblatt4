@@ -1,0 +1,16 @@
+﻿<?xml version="1.0"?>
+<DTS:ConnectionManager xmlns:DTS="www.microsoft.com/SqlServer/Dts"
+  DTS:ObjectName="sqlservervier.f4.htw-berlin.de.u600971.u600971"
+  DTS:DTSID="{4927D1AF-C3CB-486D-8CC1-F08480649FFB}"
+  DTS:CreationName="OLEDB">
+  <DTS:ObjectData>
+    <DTS:ConnectionManager
+      DTS:ConnectRetryCount="1"
+      DTS:ConnectRetryInterval="5"
+      DTS:ConnectionString="Data Source=sqlservervier.f4.htw-berlin.de;User ID=u600971;Initial Catalog=u600971;Provider=MSOLEDBSQL.1;Persist Security Info=True;Application Name=SSIS-Übungsaufgabe-{4927D1AF-C3CB-486D-8CC1-F08480649FFB}sqlservervier.f4.htw-berlin.de.u600971.u600971;Auto Translate=False;">
+      <DTS:Password
+        DTS:Name="Password"
+        Sensitive="1">AQAAANCMnd8BFdERjHoAwE/Cl+sBAAAASDyJT4l90EGJIfzjAZdmgQAAAAACAAAAAAAQZgAAAAEAACAAAAD0fabHCCtpJ6CfFYsmbQXRBA3sMg5r4RfPPO0f8snNhwAAAAAOgAAAAAIAACAAAADZ6n78Pz9lnNq2QZnWrU7OFO76IInJoodIN2LuR9CgIoAAAAArBy7qOEeJJ8i9nZbfyK6m1vbcA5hHmDNFTorpVhXXvW6cTjKzJIrgaarX3+I3tXxV99z5jChZMvixMfxpqN97yugRz623rIR/dlje+N4ijJOcSCjOO5RCV4QAcIA8LiIhYhqtTm3Wr05oM5kdfNmAx6qayafLg79HrmD62nMEAEAAAADqkpulqdyuv8tZ2KgCl/isGZ/0+z1J/O9WHp7T7KFAUjJPoZ3FE3QTcjgvO/i1qmCugYTGO5AqQDEZIgsEUDuW</DTS:Password>
+    </DTS:ConnectionManager>
+  </DTS:ObjectData>
+</DTS:ConnectionManager>

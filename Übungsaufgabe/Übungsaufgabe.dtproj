@@ -32,7 +32,7 @@
         <SSIS:Packages>
           <SSIS:Package SSIS:Name="Produktdimension.dtsx" SSIS:EntryPoint="1" />
           <SSIS:Package SSIS:Name="Kundendimension.dtsx" SSIS:EntryPoint="1" />
-          <SSIS:Package SSIS:Name="DatumDimension.dtsx.dtsx" SSIS:EntryPoint="1" />
+          <SSIS:Package SSIS:Name="DatumDimension.dtsx" SSIS:EntryPoint="1" />
           <SSIS:Package SSIS:Name="Geographiedimension.dtsx" SSIS:EntryPoint="1" />
         </SSIS:Packages>
         <SSIS:ConnectionManagers>

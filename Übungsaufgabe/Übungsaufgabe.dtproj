@@ -32,7 +32,7 @@
         <SSIS:Packages>
           <SSIS:Package SSIS:Name="Produktdimension.dtsx" SSIS:EntryPoint="1" />
           <SSIS:Package SSIS:Name="Kundendimension.dtsx" SSIS:EntryPoint="1" />
-          <SSIS:Package SSIS:Name="Produktdimension 1.dtsx" SSIS:EntryPoint="1" />
+          <SSIS:Package SSIS:Name="DatumDimension.dtsx.dtsx" SSIS:EntryPoint="1" />
           <SSIS:Package SSIS:Name="Geographiedimension.dtsx" SSIS:EntryPoint="1" />
         </SSIS:Packages>
         <SSIS:ConnectionManagers>
@@ -375,7 +375,7 @@
               </SSIS:Properties>
               <SSIS:Parameters />
             </SSIS:PackageMetaData>
-            <SSIS:PackageMetaData SSIS:Name="Produktdimension 1.dtsx">
+            <SSIS:PackageMetaData SSIS:Name="DatumDimension.dtsx">
               <SSIS:Properties>
                 <SSIS:Property SSIS:Name="ID">{04E291C0-94EE-4890-816D-83042FEB292D}</SSIS:Property>
                 <SSIS:Property SSIS:Name="Name">Package</SSIS:Property>
